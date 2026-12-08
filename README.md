@@ -1,2 +1,4 @@
-# myfirstsite
+Яремченко Даріна- сайт учениці 11Г # myfirstsite
 my first site
+Учениця 11Г
+Мій перший проєкт
